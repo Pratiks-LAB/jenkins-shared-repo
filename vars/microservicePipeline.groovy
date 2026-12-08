@@ -95,7 +95,7 @@ def call() {
                 steps {
                     configFileProvider([
                         configFile(
-                            fileId: 'MAVEN_Settings',
+                            fileId: 'fae969f8-3865-4f94-bbda-54dbc6f7b1d4',
                             variable: 'MAVEN_SETTINGS'
                         )
                     ]) {
