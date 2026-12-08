@@ -13,7 +13,7 @@ def call() {
 
             jfrogBaseUrl: 'http://172.31.42.245:8081/artifactory/libs-snapshot-local',
 
-            tomcatHome: '/usr/tomcat/tomcat10',
+            tomcatHome: '/opt/tomcat/tomcat-11',
             contextPath: 'sample-webapp'
         ]
     ]
