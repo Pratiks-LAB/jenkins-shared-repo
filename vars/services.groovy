@@ -3,8 +3,7 @@ def call() {
         'sample-webapp': [
             gitUrl    : 'https://github.com/Pratiks-LAB/sample-webapp.git',
             branch    : 'main',
-            sonarKey  : 'sample-webapp',
-            artifactId: 'sample-webapp'
+            sonarKey  : 'Jenkins_Demo'
         ]
     ]
 }
